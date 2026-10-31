@@ -18,14 +18,14 @@
 ## Links
 - **Script Method** — source code can be found [here](./Script).
 - **Extension Method** — source code can be found [here](./Extension).
--- **Wiki** - can be found [here](https://github.com/WiLuX-Source/Discord-Token-Login/wiki)
+- **Wiki** — can be found [here](https://github.com/WiLuX-Source/Discord-Token-Login/wiki)
 <br></br>
 
 ## 📚 Used Sources 📚
 - **Discord Token Login Root Code**
 - **[Downloading files via simple text](https://robkendal.co.uk/blog/2020-04-17-saving-text-to-client-side-file-using-vanilla-js)**
 - **[Bookmarklet Creation](https://github.com/Kappador/Token-Bookmark-Login)**
-- **[Extension Method GUI](https://www.youtube.com/watch?v=W7FaYfuwu70)
+- **[Extension Method GUI](https://www.youtube.com/watch?v=W7FaYfuwu70)**
 
 <br></br>
 
